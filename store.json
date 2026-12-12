@@ -36298,6 +36298,98 @@
 ],
 "mf_periods": null,
 "provisional": true
+},
+"2026-12-11": {
+"operating_income": {
+"total_rooms": 121,
+"occupied": 96.0,
+"occupancy": 0.7934,
+"adr": 9224.95,
+"revpar": 7318.9694214876035,
+"total_covers": null,
+"apc": null,
+"room_revenue": 885595.3,
+"fb_revenue": 407840.53,
+"ood_revenue": 88578.76,
+"total_hotel_revenue": 1382014.59,
+"comp_rooms": null,
+"house_use": null
+},
+"fb_details": {
+"total_rnl": 221234.12000000002,
+"banquet_other": 150000.0,
+"ird": 36606.41
+},
+"outlet_details": [
+{
+"name": "812 CE",
+"covers": null,
+"avg_check": null,
+"revenue": 100279.55
+},
+{
+"name": "812 Meal Plan",
+"covers": null,
+"avg_check": null,
+"revenue": 38475.0
+},
+{
+"name": "IRD",
+"covers": null,
+"avg_check": null,
+"revenue": 36606.41
+},
+{
+"name": "Brubon Caf\u00e9",
+"covers": null,
+"avg_check": null,
+"revenue": 44044.23
+},
+{
+"name": "The Deck (Starbucks)",
+"covers": null,
+"avg_check": null,
+"revenue": 8968.42
+},
+{
+"name": "Baroda Grill (BGC)",
+"covers": null,
+"avg_check": null,
+"revenue": 28261.4
+},
+{
+"name": "Banquet",
+"covers": null,
+"avg_check": null,
+"revenue": 150000.0
+},
+{
+"name": "MBOW",
+"covers": null,
+"avg_check": null,
+"revenue": 1205.52
+}
+],
+"ood": [
+{
+"name": "Spa",
+"revenue": 39250.0
+},
+{
+"name": "Transportation",
+"revenue": 17218.64
+},
+{
+"name": "Guest Laundry",
+"revenue": 10985.5
+},
+{
+"name": "Others Misc.",
+"revenue": 21124.619999999995
+}
+],
+"mf_periods": null,
+"provisional": true
 }
 }
 }
